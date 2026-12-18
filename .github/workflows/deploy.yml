@@ -26,11 +26,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            index.html
-            style.css
-            script.js
-            resume.html
-            biodata.html
+          path: .
       - id: deployment
         uses: actions/deploy-pages@v4
